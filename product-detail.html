@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Tags -->
+  <title>Product Details | Wellness Kenya</title>
+  <meta name="description" content="View ingredients, benefits, dosage directions, and details for our natural health remedies. Pure Kenyan organic wellness.">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navigation Menu -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo-link" id="header-logo">
+        <svg class="logo-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="28" fill="var(--color-primary)" opacity="0.15"/>
+          <path d="M32 12C26 24 20 34 32 50C44 34 38 24 32 12Z" fill="var(--color-primary)" stroke="var(--color-primary)" stroke-width="2"/>
+          <path d="M22 28C28 28 32 34 32 42C32 34 36 28 42 28" stroke="var(--color-secondary)" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">Wellness Kenya</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link" id="nav-home">Home</a>
+        <a href="products.html" class="nav-link active" id="nav-products">Products</a>
+        <a href="about.html" class="nav-link" id="nav-about">About Us</a>
+        <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" aria-label="Shopping Cart" id="cart-button">
+          <svg class="cart-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+        <a href="products.html" class="btn btn-primary" id="btn-header-shop" style="padding: 10px 20px; font-size: 0.95rem;">Shop Now</a>
+        <button class="menu-toggle" aria-label="Toggle Menu" id="hamburger-menu">
+          <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer Overlay -->
+  <div class="mobile-nav-overlay">
+    <div class="mobile-nav">
+      <button class="mobile-nav-close" aria-label="Close Menu">
+        <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <nav class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link" id="mob-nav-home">Home</a>
+        <a href="products.html" class="mobile-nav-link active" id="mob-nav-products">Products</a>
+        <a href="about.html" class="mobile-nav-link" id="mob-nav-about">About Us</a>
+        <a href="contact.html" class="mobile-nav-link" id="mob-nav-contact">Contact</a>
+      </nav>
+      <div class="mobile-nav-footer">
+        <p>Wellness Kenya &copy; 2026</p>
+        <p style="margin-top: 8px;">Pure Kenyan Wellness</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dynamic Product Detail Panel -->
+  <main class="section">
+    <div class="container" id="product-detail-container">
+      <!-- Loaded dynamically via JavaScript based on ID parameter -->
+      <div style="text-align: center; padding: 100px 0;">
+        <p style="color: var(--color-gray-medium);">Loading natural remedy details...</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-column footer-about">
+        <h3>Wellness Kenya</h3>
+        <p>Wellness Kenya is Nairobi's premier store for 100% organic and locally-sourced natural remedies. We are committed to premium quality and bridging the gap between nature and scientifically-backed daily vitality.</p>
+        <div class="footer-socials">
+          <a href="https://facebook.com" class="footer-social-icon" target="_blank" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M9 8H7v3h2v9h4v-9h3.6l.4-3H13V6c0-.5.5-1 1-1h3V2h-4c-2.5 0-4.5 2-4.5 4.5V8z"/></svg>
+          </a>
+          <a href="https://instagram.com" class="footer-social-icon" target="_blank" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://twitter.com" class="footer-social-icon" target="_blank" aria-label="Twitter/X">
+            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-column footer-links">
+        <h3>Quick Links</h3>
+        <ul class="footer-links-list">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="products.html" class="footer-link">Products Catalog</a></li>
+          <li><a href="about.html" class="footer-link">About Wellness Kenya</a></li>
+          <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-column footer-contact">
+        <h3>Get In Touch</h3>
+        <div class="footer-contact-list">
+          <div class="footer-contact-item">
+            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div>
+              <p style="font-weight: 600; color: white;">Phone Number</p>
+              <p><a href="tel:+254712345678">+254 712 345 678</a></p>
+            </div>
+          </div>
+          
+          <div class="footer-contact-item">
+            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div>
+              <p style="font-weight: 600; color: white;">Email Address</p>
+              <p><a href="mailto:info@wellnesskenya.co.ke">info@wellnesskenya.co.ke</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <div class="footer-copy">
+        &copy; 2026 Wellness Kenya. All rights reserved. Pure Kenyan Natural Wellness.
+      </div>
+      <div class="footer-bottom-links">
+        <a href="about.html">Faith Mumbi (Founder)</a>
+        <a href="contact.html">Nairobi, Kenya</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="products.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
