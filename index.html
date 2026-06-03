@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Tags -->
+  <title>Wellness Kenya | Premium Organic Remedies & Vitamins</title>
+  <meta name="description" content="Nairobi's premier wellness store for 100% organic and locally-sourced natural remedies. Explore vitamins, herbal extracts, and immune support formulas.">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navigation Menu -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo-link" id="header-logo">
+        <svg class="logo-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="28" fill="var(--color-primary)" opacity="0.15"/>
+          <path d="M32 12C26 24 20 34 32 50C44 34 38 24 32 12Z" fill="var(--color-primary)" stroke="var(--color-primary)" stroke-width="2"/>
+          <path d="M22 28C28 28 32 34 32 42C32 34 36 28 42 28" stroke="var(--color-secondary)" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">Wellness Kenya</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link active" id="nav-home">Home</a>
+        <a href="products.html" class="nav-link" id="nav-products">Products</a>
+        <a href="about.html" class="nav-link" id="nav-about">About Us</a>
+        <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" aria-label="Shopping Cart" id="cart-button">
+          <svg class="cart-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+        <a href="products.html" class="btn btn-primary" id="btn-header-shop" style="padding: 10px 20px; font-size: 0.95rem;">Shop Now</a>
+        <button class="menu-toggle" aria-label="Toggle Menu" id="hamburger-menu">
+          <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer Overlay -->
+  <div class="mobile-nav-overlay">
+    <div class="mobile-nav">
+      <button class="mobile-nav-close" aria-label="Close Menu">
+        <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <nav class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link active" id="mob-nav-home">Home</a>
+        <a href="products.html" class="mobile-nav-link" id="mob-nav-products">Products</a>
+        <a href="about.html" class="mobile-nav-link" id="mob-nav-about">About Us</a>
+        <a href="contact.html" class="mobile-nav-link" id="mob-nav-contact">Contact</a>
+      </nav>
+      <div class="mobile-nav-footer">
+        <p>Wellness Kenya &copy; 2026</p>
+        <p style="margin-top: 8px;">Pure Kenyan Wellness</p>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            100% Organically Sourced in Kenya
+          </div>
+          <h1 class="hero-title">Reclaim Your Vitality with <span>Pure Natural Remedies</span></h1>
+          <p class="hero-text">Wellness Kenya offers ethically sourced vitamins, premium superfoods, and immune support formulas. Handcrafted directly from local fields to support your holistic wellness journey.</p>
+          <div class="hero-buttons">
+            <a href="products.html" class="btn btn-primary" id="hero-btn-shop">Explore Shop</a>
+            <a href="about.html" class="btn btn-outline" id="hero-btn-about">Our Mission</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-circle-bg"></div>
+          <div class="hero-image-container">
+            <!-- Premium styled Vector illustration of botanical elements -->
+            <svg class="hero-graphic" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="grad-leaf" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="var(--color-cream)" />
+                  <stop offset="100%" stop-color="var(--color-accent)" />
+                </linearGradient>
+              </defs>
+              <!-- Background glowing circles -->
+              <circle cx="100" cy="100" r="80" fill="white" opacity="0.1" />
+              <!-- Leaf silhouettes -->
+              <path d="M100 30C100 30 130 70 130 110C130 150 100 170 100 170C100 170 70 150 70 110C70 70 100 30 100 30Z" fill="url(#grad-leaf)" opacity="0.9" />
+              <!-- Inner leaf details -->
+              <path d="M100 30V170" stroke="var(--color-primary-dark)" stroke-width="2" stroke-linecap="round" />
+              <path d="M100 70C110 80 120 90 125 100" stroke="var(--color-primary-dark)" stroke-width="2" stroke-linecap="round" />
+              <path d="M100 90C110 100 120 110 125 120" stroke="var(--color-primary-dark)" stroke-width="2" stroke-linecap="round" />
+              <path d="M100 110C110 120 115 130 120 140" stroke="var(--color-primary-dark)" stroke-width="2" stroke-linecap="round" />
+              
+              <path d="M100 70C90 80 80 90 75 100" stroke="var(--color-primary-dark)" stroke-width="2" stroke-linecap="round" />
+              <path d="M100 90C90 100 80 110 75 120" stroke="var(--color-primary-dark)" stroke-width="2" stroke-linecap="round" />
+              <path d="M100 110C90 120 85 130 80 140" stroke="var(--color-primary-dark)" stroke-width="2" stroke-linecap="round" />
+              
+              <!-- Small accent stars -->
+              <path d="M150 50L153 57L160 58L155 63L156 70L150 66L144 70L145 63L140 58L147 57L150 50Z" fill="var(--color-accent)" />
+              <path d="M50 140L52 144L56 145L53 148L54 152L50 150L46 152L47 148L44 145L48 144L50 140Z" fill="var(--color-white)" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Bar -->
+    <section class="benefits-bar">
+      <div class="container benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon-container">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="benefit-info">
+            <h3>100% Organic & Local</h3>
+            <p>Sourced ethically and sustainably from independent farms across Kenya.</p>
+          </div>
+        </div>
+        
+        <div class="benefit-card">
+          <div class="benefit-icon-container">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 9.172V5L8 4z" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="benefit-info">
+            <h3>Scientifically Verified</h3>
+            <p>Lab-tested for heavy metals, purity, biological density, and potency.</p>
+          </div>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon-container">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="benefit-info">
+            <h3>Nairobi Doorstep Delivery</h3>
+            <p>Enjoy prompt door-to-door delivery. Free for orders above Ksh 5,000.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title-wrap">
+          <h2 class="section-title">Featured Natural Remedies</h2>
+          <p class="section-subtitle">A curated selection of our popular, nutrient-rich health formulas and herbal essentials.</p>
+        </div>
+        <div id="featured-products-grid" class="products-grid">
+          <!-- Dynamically populated by main.js -->
+        </div>
+        <div style="text-align: center; margin-top: 56px;">
+          <a href="products.html" class="btn btn-secondary" id="btn-featured-view-all">View All Products</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section why-choose-us">
+      <div class="container why-grid">
+        <div class="why-image-wrapper">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="70" fill="var(--color-primary-light)" opacity="0.1" />
+            <path d="M100 45C100 45 125 75 125 105C125 135 100 155 100 155C100 155 75 135 75 105C75 75 100 45 100 45Z" fill="var(--color-secondary)" opacity="0.8" />
+            <circle cx="100" cy="105" r="25" fill="var(--color-white)" />
+            <path d="M92 105L97 110L109 98" stroke="var(--color-primary)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="why-content">
+          <h2 style="font-size: 2.2rem; margin-bottom: 24px; line-height: 1.2;">Crafting a Healthier Kenya, Naturally</h2>
+          <p style="color: var(--color-gray-medium); margin-bottom: 32px; font-size: 1.05rem;">We bridge the gap between ancient botanical wisdom and modern wellness standards. Every product we supply conforms to rigorous purity criteria.</p>
+          <div class="why-features">
+            <div class="why-feature-item">
+              <span class="why-feature-num">1</span>
+              <div class="why-feature-text">
+                <h3>Absolute Chemical Purity</h3>
+                <p>Zero fillers, synthetic flow agents, binder compounds, or artificial coloring agents. Only pure natural raw nutrients.</p>
+              </div>
+            </div>
+
+            <div class="why-feature-item">
+              <span class="why-feature-num">2</span>
+              <div class="why-feature-text">
+                <h3>Ethically & Locally Grown</h3>
+                <p>We work directly with local organic agricultural cooperatives in Kenya to support rural farming communities.</p>
+              </div>
+            </div>
+
+            <div class="why-feature-item">
+              <span class="why-feature-num">3</span>
+              <div class="why-feature-text">
+                <h3>Eco-Conscious Packaging</h3>
+                <p>We pack our powders and remedies in recyclable, light-protective glass jars or biodegradable kraft pouches.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title-wrap">
+          <h2 class="section-title">What Our Community Says</h2>
+          <p class="section-subtitle">Real experiences shared by individuals who have incorporated our products into their health routines.</p>
+        </div>
+        
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-stars">
+              <!-- 5 Stars -->
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+            </div>
+            <p class="testimonial-quote">"The Turmeric & Ginger Tea has worked wonders for my morning digestion and joint comfort. Highly recommend Wellness Kenya!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">NK</div>
+              <div class="author-name">
+                <h4>Njeri K.</h4>
+                <p>Nairobi, Kenya</p>
+              </div>
+            </div>
+          </article>
+          
+          <article class="testimonial-card">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+            </div>
+            <p class="testimonial-quote">"Moringa Powder gives me a clean energy boost that lasts all day without the coffee crash. Plus, it's organic and local!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">OO</div>
+              <div class="author-name">
+                <h4>Otieno O.</h4>
+                <p>Kisumu, Kenya</p>
+              </div>
+            </div>
+          </article>
+          
+          <article class="testimonial-card">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+              <svg viewBox="0 0 24 24" style="fill: var(--color-gray-light); color: var(--color-gray-light);"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+            </div>
+            <p class="testimonial-quote">"Excellent customer service and prompt delivery. The Vitamin C + Zinc capsules are now a staple in my family's immune routine."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AW</div>
+              <div class="author-name">
+                <h4>Amina W.</h4>
+                <p>Mombasa, Kenya</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-column footer-about">
+        <h3>Wellness Kenya</h3>
+        <p>Wellness Kenya is Nairobi's premier store for 100% organic and locally-sourced natural remedies. We are committed to premium quality and bridging the gap between nature and scientifically-backed daily vitality.</p>
+        <div class="footer-socials">
+          <a href="https://facebook.com" class="footer-social-icon" target="_blank" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M9 8H7v3h2v9h4v-9h3.6l.4-3H13V6c0-.5.5-1 1-1h3V2h-4c-2.5 0-4.5 2-4.5 4.5V8z"/></svg>
+          </a>
+          <a href="https://instagram.com" class="footer-social-icon" target="_blank" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://twitter.com" class="footer-social-icon" target="_blank" aria-label="Twitter/X">
+            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-column footer-links">
+        <h3>Quick Links</h3>
+        <ul class="footer-links-list">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="products.html" class="footer-link">Products Catalog</a></li>
+          <li><a href="about.html" class="footer-link">About Wellness Kenya</a></li>
+          <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-column footer-contact">
+        <h3>Get In Touch</h3>
+        <div class="footer-contact-list">
+          <div class="footer-contact-item">
+            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div>
+              <p style="font-weight: 600; color: white;">Phone Number</p>
+              <p><a href="tel:+254712345678">+254 712 345 678</a></p>
+            </div>
+          </div>
+          
+          <div class="footer-contact-item">
+            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div>
+              <p style="font-weight: 600; color: white;">Email Address</p>
+              <p><a href="mailto:info@wellnesskenya.co.ke">info@wellnesskenya.co.ke</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <div class="footer-copy">
+        &copy; 2026 Wellness Kenya. All rights reserved. Pure Kenyan Natural Wellness.
+      </div>
+      <div class="footer-bottom-links">
+        <a href="about.html">Faith Mumbi (Founder)</a>
+        <a href="contact.html">Nairobi, Kenya</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="products.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
